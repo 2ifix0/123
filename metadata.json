@@ -1,0 +1,6 @@
+{
+  "name": "MyOS Control Center",
+  "description": "Universal native control center for managing Windows, Linux, and Fedora machines with realtime telemetry, process control, file management, terminal, power actions, and VPN management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
